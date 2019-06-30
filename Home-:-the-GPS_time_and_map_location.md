@@ -1,4 +1,4 @@
-Welcome to the GPS_time_and_map wiki!
+Welcome to the GPS_time_and_map_location wiki!
 
 アプリUberやバスを待つとき、待ち合わせをしているとき、相手やタクシーやバスがあと何分でくるのかがわかるアプリを開発したい。
 待っているときに知りたい情報は、
